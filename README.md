@@ -1,29 +1,18 @@
-# 👨‍💻 Mohamed Waleed | Software Engineer 
-
-<p align="left">
-  <img src="https://img.shields.io/badge/University-European%20University%20of%20Lefke-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-3rd%20Year%20Student-green?style=for-the-badge">
-</p>
-
-### 🎯 About Me
-I am a dedicated **Software Engineering student** at the **European University of Lefke**. My focus is on understanding the architecture of high-performance systems and mastering the logic behind scalable software.
+<div align="center">
+  <!-- شاشة تيرمينال متحركة تكتب أوامر حية -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2800&pause=1000&color=00FF9D&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=115&lines=root%40sypher-ai%3A~%23+.%2Fboot_system.sh;%5B%2B%5D+Cybersecurity+Enthusiast+%7C+AI-Driven+Builder;%5B%2B%5D+4th-Year+Software+Engineering+%40+EUL" alt="Terminal Banner" />
+</div>
 
 ---
 
-### 🛠 Tech Stack & Engineering Focus
-*   **Languages:** Experienced in Java and JavaScript for academic and personal projects.
-*   **Interests:** System Analysis, Memory Management, and Software Development Life Cycle (SDLC).
-*   **Current Research:** Conducting a technical deep-dive into modern programming languages, evaluating their syntax structures and efficiency.
+### `> SYSTEM_IDENTITY // [WHOAMI]`
 
----
-
-### 📊 Academic Projects & Goals
-- 📚 Currently working on a comprehensive technical report for the university.
-- ⚙️ Focusing on clean code practices and system-level optimization.
-- 🌍 Based in Lefke, Northern Cyprus.
-
-### 📬 Connect with me
-- **Email:** mohamed.waleed.fx@gmail.com
-
----
-*"Engineering is not just about writing code; it's about solving problems with logic and efficiency."*
+```yaml
+identity:
+  alias: "Sypher"
+  handle: "@sypher-ai"
+  name: "Mohamed Ahmed"
+  academic: "4th-Year Software Engineering Undergraduate (EUL)"
+  domain: ["Cybersecurity (Linux, Network & Web Security)", "AI-Assisted Rapid Prototyping"]
+  location: "Northern Cyprus"
+  mission: "Building clean dark-mode systems with AI and mastering offensive/defensive security."
