@@ -197,7 +197,7 @@
       <text x="342" y="129" font-family="monospace" font-size="8.5" fill="#38bdf8">[+] AI Agent Pipeline: ONLINE</text>
       <text x="342" y="141" font-family="monospace" font-size="8.5" fill="#94a3b8">[+] Kernel Hardening: VERIFIED</text>
       <text x="342" y="153" font-family="monospace" font-size="8.5" fill="#00ff9d">[+] Zero-Trust Mesh: ACTIVE</text>
-      <text x="342" y="165" font-family="monospace" font-size="8.5" fill="#c084fc">&gt; Deploying security-core...</text>
+      <text x="342" y="165" font-family="monospace" font-size="8.5" fill="#c084fc">&gt; Deploying Enterprise-Resource-Tracker...</text>
       <text x="342" y="177" font-family="monospace" font-size="8.5" fill="#00ff9d">$ status: OPTIMAL_100%</text>
     </g>
 
@@ -283,7 +283,7 @@
 
   
   <rect x="20" y="482" width="210" height="72" rx="10" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2" />
-  <text x="38" y="516" class="kpi-num" fill="#00ff9d">1 REPOS</text>
+  <text x="38" y="516" class="kpi-num" fill="#00ff9d">2 REPOS</text>
   <text x="38" y="537" class="kpi-sub">LIVE PUBLIC PROJECTS</text>
 
   <rect x="243" y="482" width="210" height="72" rx="10" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2" />
@@ -303,13 +303,13 @@
 
   <rect x="20" y="592" width="432" height="88" rx="10" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2" />
   <circle cx="42" cy="618" r="5" fill="#38bdf8" filter="url(#neonCyan)" />
-  <text x="56" y="623" class="card-head">security-core</text>
-  <text x="40" y="645" class="body-text">Advanced Zero-Trust Memory Security Engine — Rust</text>
-  <text x="40" y="665" font-family="&#39;Fira Code&#39;, monospace" font-size="10.5" fill="#38bdf8">RUST • LATEST DEPLOYMENT</text>
+  <text x="56" y="623" class="card-head">Enterprise-Resource-Tracker</text>
+  <text x="40" y="645" class="body-text">Web-based inventory and supply tracking dashboard.</text>
+  <text x="40" y="665" font-family="&#39;Fira Code&#39;, monospace" font-size="10.5" fill="#38bdf8">HTML • LATEST DEPLOYMENT</text>
 
   <rect x="468" y="592" width="432" height="88" rx="10" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2" />
   <circle cx="490" cy="618" r="5" fill="#00ff9d" filter="url(#neonEmerald)" />
-  <text x="504" y="623" class="card-head">Cybersecurity &amp; Linux La...</text>
-  <text x="488" y="645" class="body-text">Privilege escalation notes &amp; network security labs.</text>
-  <text x="488" y="665" font-family="&#39;Fira Code&#39;, monospace" font-size="10.5" fill="#00ff9d">SHELL/LINUX • ACTIVE REPOSITORY</text>
+  <text x="504" y="623" class="card-head">security-core</text>
+  <text x="488" y="645" class="body-text">Advanced Zero-Trust Memory Security Engine — Rust</text>
+  <text x="488" y="665" font-family="&#39;Fira Code&#39;, monospace" font-size="10.5" fill="#00ff9d">RUST • ACTIVE REPOSITORY</text>
 </svg>
